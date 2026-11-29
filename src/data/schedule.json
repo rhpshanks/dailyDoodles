@@ -790,5 +790,11 @@
     "kind": "patchwork",
     "palette": "Rose Garden",
     "title": "Velvet Tile"
+  },
+  "2026-12-12": {
+    "seed": "2026-12-12",
+    "kind": "mandala",
+    "palette": "Sea Glass",
+    "title": "Marigold Compass"
   }
 }
