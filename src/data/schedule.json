@@ -796,5 +796,11 @@
     "kind": "mandala",
     "palette": "Sea Glass",
     "title": "Marigold Compass"
+  },
+  "2026-12-13": {
+    "seed": "2026-12-13",
+    "kind": "patchwork",
+    "palette": "Monsoon",
+    "title": "Golden Wheel"
   }
 }
