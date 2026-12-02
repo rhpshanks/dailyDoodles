@@ -808,5 +808,11 @@
     "kind": "mandala",
     "palette": "Sea Glass",
     "title": "Marigold Compass"
+  },
+  "2026-12-15": {
+    "seed": "2026-12-15",
+    "kind": "patchwork",
+    "palette": "Marigold Court",
+    "title": "Quiet Wheel"
   }
 }
