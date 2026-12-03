@@ -814,5 +814,17 @@
     "kind": "patchwork",
     "palette": "Marigold Court",
     "title": "Quiet Wheel"
+  },
+  "2026-12-16": {
+    "seed": "2026-12-16",
+    "kind": "mandala",
+    "palette": "Marigold Court",
+    "title": "Bazaar Bloom"
+  },
+  "2026-12-17": {
+    "seed": "2026-12-17",
+    "kind": "patchwork",
+    "palette": "Lantern Night",
+    "title": "Paper Wheel"
   }
 }
