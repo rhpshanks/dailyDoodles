@@ -826,5 +826,11 @@
     "kind": "patchwork",
     "palette": "Lantern Night",
     "title": "Paper Wheel"
+  },
+  "2026-12-18": {
+    "seed": "2026-12-18",
+    "kind": "mandala",
+    "palette": "Monsoon",
+    "title": "Velvet Lattice"
   }
 }
