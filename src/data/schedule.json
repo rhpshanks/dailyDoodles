@@ -832,5 +832,11 @@
     "kind": "mandala",
     "palette": "Monsoon",
     "title": "Velvet Lattice"
+  },
+  "2026-12-19": {
+    "seed": "2026-12-19",
+    "kind": "patchwork",
+    "palette": "Lantern Night",
+    "title": "Saffron Bloom"
   }
 }
