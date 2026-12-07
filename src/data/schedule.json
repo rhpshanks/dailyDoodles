@@ -838,5 +838,11 @@
     "kind": "patchwork",
     "palette": "Lantern Night",
     "title": "Saffron Bloom"
+  },
+  "2026-12-20": {
+    "seed": "2026-12-20",
+    "kind": "mandala",
+    "palette": "Marigold Court",
+    "title": "Lantern Window"
   }
 }
