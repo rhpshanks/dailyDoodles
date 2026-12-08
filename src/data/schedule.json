@@ -844,5 +844,11 @@
     "kind": "mandala",
     "palette": "Marigold Court",
     "title": "Lantern Window"
+  },
+  "2026-12-21": {
+    "seed": "2026-12-21",
+    "kind": "patchwork",
+    "palette": "Marigold Court",
+    "title": "Morning Compass"
   }
 }
