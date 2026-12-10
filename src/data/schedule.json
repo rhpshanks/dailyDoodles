@@ -856,5 +856,11 @@
     "kind": "mandala",
     "palette": "Lantern Night",
     "title": "Quiet Halo"
+  },
+  "2026-12-23": {
+    "seed": "2026-12-23",
+    "kind": "patchwork",
+    "palette": "Marigold Court",
+    "title": "Monsoon Bloom"
   }
 }
