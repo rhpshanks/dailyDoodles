@@ -868,5 +868,11 @@
     "kind": "mandala",
     "palette": "Marigold Court",
     "title": "Velvet Kite"
+  },
+  "2026-12-25": {
+    "seed": "2026-12-25",
+    "kind": "patchwork",
+    "palette": "Sea Glass",
+    "title": "Golden Bloom"
   }
 }
