@@ -874,5 +874,11 @@
     "kind": "patchwork",
     "palette": "Sea Glass",
     "title": "Golden Bloom"
+  },
+  "2026-12-26": {
+    "seed": "2026-12-26",
+    "kind": "mandala",
+    "palette": "Lantern Night",
+    "title": "Lantern Courtyard"
   }
 }
