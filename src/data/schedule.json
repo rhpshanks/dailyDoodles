@@ -880,5 +880,11 @@
     "kind": "mandala",
     "palette": "Lantern Night",
     "title": "Lantern Courtyard"
+  },
+  "2026-12-27": {
+    "seed": "2026-12-27",
+    "kind": "patchwork",
+    "palette": "Lantern Night",
+    "title": "Velvet Window"
   }
 }
