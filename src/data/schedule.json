@@ -910,5 +910,11 @@
     "kind": "patchwork",
     "palette": "Marigold Court",
     "title": "Golden Lattice"
+  },
+  "2027-01-01": {
+    "seed": "2027-01-01",
+    "kind": "mandala",
+    "palette": "Lantern Night",
+    "title": "Marigold Wheel"
   }
 }
