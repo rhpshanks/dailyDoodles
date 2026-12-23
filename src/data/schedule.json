@@ -940,5 +940,11 @@
     "kind": "mandala",
     "palette": "Lantern Night",
     "title": "Garden Window"
+  },
+  "2027-01-06": {
+    "seed": "2027-01-06",
+    "kind": "patchwork",
+    "palette": "Monsoon",
+    "title": "Bazaar Wheel"
   }
 }
