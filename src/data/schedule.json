@@ -946,5 +946,11 @@
     "kind": "patchwork",
     "palette": "Monsoon",
     "title": "Bazaar Wheel"
+  },
+  "2027-01-07": {
+    "seed": "2027-01-07",
+    "kind": "mandala",
+    "palette": "Lantern Night",
+    "title": "Paper Compass"
   }
 }
