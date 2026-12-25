@@ -952,5 +952,11 @@
     "kind": "mandala",
     "palette": "Lantern Night",
     "title": "Paper Compass"
+  },
+  "2027-01-08": {
+    "seed": "2027-01-08",
+    "kind": "patchwork",
+    "palette": "Sea Glass",
+    "title": "Monsoon Compass"
   }
 }
