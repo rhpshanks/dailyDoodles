@@ -982,5 +982,11 @@
     "kind": "patchwork",
     "palette": "Rose Garden",
     "title": "Lantern Window"
+  },
+  "2027-01-13": {
+    "seed": "2027-01-13",
+    "kind": "mandala",
+    "palette": "Rose Garden",
+    "title": "Bazaar Lattice"
   }
 }
