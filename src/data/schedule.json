@@ -988,5 +988,11 @@
     "kind": "mandala",
     "palette": "Rose Garden",
     "title": "Bazaar Lattice"
+  },
+  "2027-01-14": {
+    "seed": "2027-01-14",
+    "kind": "patchwork",
+    "palette": "Marigold Court",
+    "title": "Lantern Compass"
   }
 }
