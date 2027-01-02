@@ -994,5 +994,11 @@
     "kind": "patchwork",
     "palette": "Marigold Court",
     "title": "Lantern Compass"
+  },
+  "2027-01-15": {
+    "seed": "2027-01-15",
+    "kind": "mandala",
+    "palette": "Marigold Court",
+    "title": "Lantern Petal"
   }
 }
